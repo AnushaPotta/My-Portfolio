@@ -50,6 +50,7 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  position: relative;
 }
 
 .hero-intro {
@@ -275,6 +276,19 @@ html {
   font-size: 28px;
   color: #202a44;
   cursor: pointer;
+}
+
+.nav-links.active {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  top: 85px;
+  right: 20px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 12px;
+  gap: 20px;
+  z-index: 10;
 }
 @media (max-width: 768px) {
   .hero {
