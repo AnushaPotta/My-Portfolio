@@ -307,4 +307,23 @@ html {
   .nav-links {
     display: none;
   }
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+  footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+  .about {
+    padding: 60px 20px;
+  }
+  .projects,
+  .contact {
+    padding: 60px 20px;
+  }
+  .projects-content h2,
+  .contact-content h2 {
+    font-size: 30px;
+  }
 }
