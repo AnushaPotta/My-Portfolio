@@ -290,6 +290,28 @@ html {
   gap: 20px;
   z-index: 10;
 }
+.project-link {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 18px;
+  background-color: #4779e8;
+  color: white;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.project-link:hover {
+  background-color: #202a44;
+}
+.github-link {
+  margin-left: 20px;
+  background-color: #202a44;
+}
+.github-link:hover {
+  background-color: #4779e8;
+}
 @media (max-width: 768px) {
   .hero {
     flex-direction: column;
